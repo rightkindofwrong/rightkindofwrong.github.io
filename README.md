@@ -31,7 +31,7 @@ To serve it at https://g0kul6.github.io/ instead, name the repository `g0kul6.gi
 
 ## Things to fill in
 
-- **Links:** Paper opens `paper.pdf` (replace that file to update the paper). The arXiv button still points to `#`; add its `href` once the paper is on arXiv.
+- **Links:** Paper opens `paper.pdf` (replace that file to update the paper). arXiv points to https://arxiv.org/abs/2611.36563.
 - **Benchmark clips:** all 25 are in `media/bench/`, encoded with a keyframe every half second so scrubbing stays smooth. To rebuild them from the original `offline_benchmark` videos, run `./make_benchmark_clips.sh /path/to/offline_benchmark`.
 
 ## Preview locally
